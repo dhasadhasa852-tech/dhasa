@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+header {
+  background: #0a1f44;
+  padding: 15px 50px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff4d4d;
+}
+
+.contact-btn {
+  background: #ff4d4d;
+  padding: 8px 16px;
+  border-radius: 5px;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0a1f44;
+  color: white;
+  padding: 60px 50px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.hero-text h3 {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  margin-right: 15px;
+  color: white;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff4d4d;
+}
+
+.hero-img img {
+  width: 500px;
+  border-radius: 10px;
+}
+
+/* Stats Section */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background: #ff4d4d;
+  color: white;
+  padding: 30px 50px;
+}
+
+.stat-box {
+  text-align: center;
+}
+
+.stat-box h2 {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.stat-box p {
+  margin-top: 5px;
+  font-size: 14px;
+}
